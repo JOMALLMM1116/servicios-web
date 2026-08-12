@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Servicios</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1>Servicios</h1>
+    <p class="lema">Soluciones de desarrollo web y despliegue en contenedores</p>
+  </header>
+
+  <nav aria-label="Navegación principal">
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main id="inicio">
+    <section id="servicios">
+      <h2>Catálogo de servicios</h2>
+      <p>Estos son los servicios disponibles actualmente. Los precios están
+         expresados en quetzales e incluyen la puesta en marcha.</p>
+
+      <table>
+        <caption>Servicios ofrecidos y sus precios</caption>
+        <thead>
+          <tr>
+            <th scope="col">Nombre del servicio</th>
+            <th scope="col">Descripción</th>
+            <th scope="col">Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Desarrollo de sitio web</td>
+            <td>Sitio estático responsivo construido con HTML5 semántico y CSS,
+                optimizado para buscadores y accesibilidad.</td>
+            <td class="precio">Q 2,500.00</td>
+          </tr>
+          <tr>
+            <td>Despliegue en contenedores</td>
+            <td>Empaquetado de la aplicación en una imagen de Docker,
+                publicación en un registro y puesta en producción.</td>
+            <td class="precio">Q 1,800.00</td>
+          </tr>
+          <tr>
+            <td>Administración de base de datos</td>
+            <td>Instalación y configuración de PostgreSQL o SQL Server con
+                volúmenes persistentes y respaldos programados.</td>
+            <td class="precio">Q 3,200.00</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <button type="button" id="solicitar">Solicitar información</button>
+      <p class="aviso" id="aviso" hidden>
+        Gracias por tu interés. Te contactaremos en las próximas 24 horas.
+      </p>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <p>José Manuel Maquín Leal &middot; Cobán, Alta Verapaz</p>
+    <p class="fino">Universidad Mariano Gálvez de Guatemala</p>
+  </footer>
+
+  <script>
+    document.getElementById('solicitar').addEventListener('click', function () {
+      document.getElementById('aviso').hidden = false;
+    });
+  </script>
+
+</body>
+</html>

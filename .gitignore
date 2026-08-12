@@ -1,0 +1,16 @@
+# Credenciales
+.env
+*.pem
+*.key
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Registros
+*.log
